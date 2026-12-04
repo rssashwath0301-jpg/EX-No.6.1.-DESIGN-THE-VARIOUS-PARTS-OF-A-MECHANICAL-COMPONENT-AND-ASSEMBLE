@@ -42,8 +42,10 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 7\. Use the **Move** command to adjust the positions and orientations of the assembled components. Check that all parts are properly fitted and aligned.
 
 8\. After completing the assembly, switch to the Drawing workspace, generate the required orthographic views and save the final assembly design.
+
+
 <img width="561" height="314" alt="image" src="https://github.com/user-attachments/assets/4bf6867c-f7cb-4422-bd6d-112b77e80ac9" />
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/805e1e22-1f13-41bf-a3af-1d033d1532e7" />
+<img width="500" height="306" alt="image" src="https://github.com/user-attachments/assets/420812b4-bf35-4c40-81d1-79c981a6c66d" />
 <img width="566" height="368" alt="image" src="https://github.com/user-attachments/assets/ff683b39-40fc-4806-94d3-3bc8cc675f20" />
 <img width="657" height="369" alt="image" src="https://github.com/user-attachments/assets/2d81f047-1723-4066-9045-87887edb9d4e" />
 <img width="698" height="375" alt="image" src="https://github.com/user-attachments/assets/86155911-f9d1-49b1-bc9e-6182ed20e29a" />
